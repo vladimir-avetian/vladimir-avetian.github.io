@@ -1,19 +1,21 @@
 ---
-layout: single
+layout: standalone
 permalink: /teaching
 title: "Teaching"
-excerpt: "Courses"
-author_profile: true
-redirect_from:
-  - /teaching/
-  - /teaching.html
+sitemap: false
 ---
 
-+ Statistics for Social Scientists
-_2019, 2021, 2022_ - Lecturer
-
-+ Quantitative and Mathematical Methods for Social Sciences
-_2020, 2021_ - Lecturer
-
-+ Populism and Autocracy
-_2020, 2021_ - TA of course given by Prof. Sergeï Guriev
+<ul class="papers" role="list">
+  <li class="paper">
+    <h2 class="paper-title">Statistics for Social Scientists</h2>
+    <p class="coauthors">Lecturer, 2019, 2021, 2022</p>
+  </li>
+  <li class="paper">
+    <h2 class="paper-title">Quantitative and Mathematical Methods for Social Sciences</h2>
+    <p class="coauthors">Lecturer, 2020, 2021</p>
+  </li>
+  <li class="paper">
+    <h2 class="paper-title">Populism and Autocracy</h2>
+    <p class="coauthors">Teaching assistant for Prof. Sergeï Guriev, 2020, 2021</p>
+  </li>
+</ul>

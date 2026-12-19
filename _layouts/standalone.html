@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, follow">
+    <title>{{ page.title | escape }} — Vladimir Avetian</title>
+    <link rel="icon" href="/assets/homepage/favicon.svg?v=1" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/homepage/style.css?v=2">
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <nav aria-label="Main navigation">
+          <a href="/">Vladimir Avetian</a>
+          <div class="section-links">
+            <a href="/#research">Research</a>
+            <a href="/#contact">Contact</a>
+          </div>
+        </nav>
+      </header>
+      <main>
+        <h1>{{ page.title | escape }}</h1>
+        {{ content }}
+      </main>
+    </div>
+  </body>
+</html>
